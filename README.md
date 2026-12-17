@@ -1,10 +1,6 @@
 # Companion
 
-Unofficial prototype for [OpenCode](https://opencode.ai).
-
-Originally built by Amniscient
-
-This is not the OpenCode app. Anomaly has not released or endorsed it. OpenCode's Android app is still described as coming soon on [opencode.ai/mobile](https://opencode.ai/mobile). The interface here is original and does not use OpenCode logo files.
+Connect to an [OpenCode](https://opencode.ai) server from Android. Amniscient built this independent prototype. Anomaly has no affiliation with the project. [Official OpenCode mobile information](https://opencode.ai/mobile).
 
 The session model, demo fixtures, permission decisions, and the documented HTTP contract live in Helium (`helium/app.amni`). The Android shell draws that model in a terminal theme (system, light, or dark; ink, phosphor, amber, or cyan), speaks HTTPS with the platform trust store, and keeps the server password in the Android Keystore. Message reactions are local marks in the style of grok-remote's chat UI. OpenCode has no reaction API, so they are not synced. Demo mode does not send them.
 
